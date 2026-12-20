@@ -9,7 +9,7 @@ Volleyball (MLV)](https://mlvb.com) leagues.
 
 This data can be accessed in two ways:
 
--  You can manually download the `.parquet` files via the release pages.
+-  You can manually download the `.parquet` files via the [releases](https://github.com/awosoga/volleydata/releases).
 -  You can use the functions from the [`rvolleydata`](https://awosoga.github.io/rvolleydata/)/[`pyvolleydata`](https://ryanndu.github.io/pyvolleydata/) packages to load the data as data frames.
 
 ## License
